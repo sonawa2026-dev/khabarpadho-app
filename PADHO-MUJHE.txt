@@ -1,0 +1,14 @@
+APK banane ka tarika (free, GitHub par):
+1. github.com par apni repository kholein (naam: khabarpadho-app).
+2. Is zip ke andar ki SAARI files/folders (app, .github, build.gradle, settings.gradle, gradle.properties ...) repository mein upload karein.
+   Dhyan rahe: .github folder aur app/debug.keystore file bhi upload ho.
+   Purani .github/workflows/main.yml file ho to use delete kar dein (sirf build.yml rahe).
+3. Upar "Actions" tab -> "APK banao" -> "Run workflow".
+4. 3-5 minute baad us run par jaakar neeche "KhabarPadho-APK" download karein. Zip kholne par .apk milega.
+5. Phone se PURANA khabar padho app ek baar HATA dein, phir naya APK install karein ("Unknown source" ki ijazat dein).
+   Yeh sirf ek baar karna hai. Ab har APK ek hi key se banega, isliye aage se naya APK purane ke upar seedha install ho jayega.
+
+Notification (FCM) ke liye: Firebase se mili google-services.json file ko app/ folder mein daalein.
+Uske bina app chalta hai, bas notification nahi aati.
+
+Note: app/debug.keystore sirf test APK ke liye hai. Play Store ke liye alag, gupt key banegi.

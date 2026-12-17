@@ -1,0 +1,36 @@
+plugins { id 'com.android.application' }
+// google-services.json Firebase se milne par hi Firebase chalu hota hai
+if (file('google-services.json').exists()) { apply plugin: 'com.google.gms.google-services' }
+android {
+    namespace 'in.khabarpadho.app'
+    compileSdk 36
+    defaultConfig {
+        applicationId "in.khabarpadho.app"
+        minSdk 24
+        targetSdk 36
+        versionCode 3
+        versionName "2.1"
+    }
+    // Har baar ek hi test-key se sign hota hai, taaki naya APK purane ke upar install ho sake.
+    // (Yeh sirf test APK ke liye hai. Play Store ka asli key alag aur gupt rahega.)
+    signingConfigs {
+        debug {
+            if (file('debug.keystore').exists()) {
+                storeFile file('debug.keystore')
+                storePassword 'android'
+                keyAlias 'androiddebugkey'
+                keyPassword 'android'
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        encoding "UTF-8"
+    }
+}
+dependencies {
+    implementation platform('com.google.firebase:firebase-bom:33.13.0')
+    implementation 'com.google.firebase:firebase-messaging'
+    implementation 'androidx.webkit:webkit:1.12.1'
+}
