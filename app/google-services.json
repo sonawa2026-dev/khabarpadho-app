@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1050991227223",
+    "project_id": "khabarpadho-b2d68",
+    "storage_bucket": "khabarpadho-b2d68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050991227223:android:29fc0bda0caf037f3a0e12",
+        "android_client_info": {
+          "package_name": "in.khabarpadho.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvh2c1sJ1taKswbtNv-bP7kK0Y5oJEblg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
